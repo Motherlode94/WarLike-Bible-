@@ -43,6 +43,8 @@ test('the security policy rule only concerns repositories that serve a page', ()
   assert.ok(verdict(gather({'index.html': '<p>', '_worker.js': "headers.set('Content-Security-Policy', \"default-src 'self'\")"})).met.includes('policy'), 'a policy set by the worker');
   assert.ok(verdict(gather({'index.html': '<p>', 'functions/_middleware.js': "return new Response(body, {headers: {'Content-Security-Policy': policy}})"})).met.includes('policy'), 'a policy set by a function');
   assert.ok(verdict(gather({'index.html': '<p>', '_worker.js': '// TODO Content-Security-Policy'})).missing.includes('policy'), 'a mention in a comment is not a policy');
+  assert.ok(verdict(gather({'public/index.html': '<p>', 'lib/security.ts': "if (!headers.has('Content-Security-Policy')) headers.set('Content-Security-Policy', policy)"})).met.includes('policy'), 'a policy set by the server module');
+  assert.ok(verdict(gather({'public/index.html': '<p>', 'lib/notes.ts': "headers.set('Content-Security-Policy', policy)"})).missing.includes('policy'), 'any file mentioning the header is not enough');
   assert.ok(verdict(gather({'public/index.html': '<p>', 'scripts/build.mjs': "await writeFile('dist/_headers', ['/*', '  Content-Security-Policy: ' + csp].join('\\n'))"})).met.includes('policy'), 'a policy written by the build');
   assert.ok(verdict(gather({'public/index.html': '<p>', 'scripts/build.mjs': "await writeFile('dist/_headers', '/*\\n  X-Frame-Options: DENY')"})).missing.includes('policy'), 'a build that writes headers without a policy');
   assert.ok(verdict(gather({'public/index.html': '<p>', 'worker/theme/worker.js': "headers.set('content-security-policy', POLICY)"})).met.includes('policy'), 'a policy set by a separate worker');
