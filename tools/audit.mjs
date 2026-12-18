@@ -36,6 +36,10 @@ export function facts(files, read) {
   for (const file of files.filter(file => /(^|\/)build\.gradle(\.kts)?$/.test(file))) {
     if (version === null) version = read(file).match(/versionName\s*=?\s*["']([^"']+)["']/)?.[1] ?? null;
   }
+  // A .NET application declares its version in its project file.
+  for (const file of files.filter(file => /\.csproj$/.test(file) && !TEST.test(file))) {
+    if (version === null) version = read(file).match(/<Version>([^<]+)<\/Version>/)?.[1] ?? null;
+  }
   const headers = files.filter(file => path.basename(file) === '_headers');
   const pages = files.filter(file => /(^|\/)index\.html$/.test(file) && !VENDORED.test(file) && !TEST.test(file));
   return {
@@ -45,8 +49,8 @@ export function facts(files, read) {
     web: pages.length > 0,
     // A policy sent by the host (_headers) or carried by the page itself (a <meta> element).
     policy: headers.some(file => /Content-Security-Policy:/i.test(read(file))) || pages.some(file => /<meta[^>]+http-equiv=["']Content-Security-Policy["']/i.test(read(file)))
-      // …or set by the code that serves the pages: a Pages worker or a Pages Function.
-      || files.filter(file => /(^|\/)_worker\.js$|(^|\/)functions\/.*\.(js|ts)$/.test(file) && !VENDORED.test(file)).some(file => /headers\.set\(\s*['"]Content-Security-Policy['"]|['"]Content-Security-Policy['"]\s*:/i.test(read(file))),
+      // …or set by the code that serves the pages: a worker or a Pages Function.
+      || files.filter(file => /(^|\/)_?worker\.js$|(^|\/)(functions|worker)\/.*\.(js|ts)$/.test(file) && !VENDORED.test(file)).some(file => /headers\.set\(\s*['"]Content-Security-Policy['"]|['"]Content-Security-Policy['"]\s*:/i.test(read(file))),
     agents: files.some(file => /^(AGENTS|CLAUDE)\.md$/.test(file)),
   };
 }

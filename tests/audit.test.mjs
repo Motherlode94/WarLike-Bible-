@@ -43,6 +43,7 @@ test('the security policy rule only concerns repositories that serve a page', ()
   assert.ok(verdict(gather({'index.html': '<p>', '_worker.js': "headers.set('Content-Security-Policy', \"default-src 'self'\")"})).met.includes('policy'), 'a policy set by the worker');
   assert.ok(verdict(gather({'index.html': '<p>', 'functions/_middleware.js': "return new Response(body, {headers: {'Content-Security-Policy': policy}})"})).met.includes('policy'), 'a policy set by a function');
   assert.ok(verdict(gather({'index.html': '<p>', '_worker.js': '// TODO Content-Security-Policy'})).missing.includes('policy'), 'a mention in a comment is not a policy');
+  assert.ok(verdict(gather({'public/index.html': '<p>', 'worker/theme/worker.js': "headers.set('content-security-policy', POLICY)"})).met.includes('policy'), 'a policy set by a separate worker');
 });
 
 test('versions are read from package.json and pyproject.toml, including dynamic ones', () => {
@@ -57,6 +58,8 @@ test('an Android project is read as one: version in Gradle, tests under androidT
   assert.equal(f.tests, 1);
   assert.equal(gather({'app/build.gradle': "versionName '2.3'"}).version, '2.3');
   assert.equal(gather({'build.gradle.kts': 'plugins { }'}).version, null);
+  assert.equal(gather({'App.csproj': '<Project><PropertyGroup><Version>0.3.0</Version></PropertyGroup></Project>'}).version, '0.3.0', 'a .NET project');
+  assert.equal(gather({'tests/App.Tests.csproj': '<Version>9</Version>'}).version, null, 'the version of a test project is not the version of the application');
   assert.equal(gather({'package.json': '{"version": "1.0.0"}', 'android/build.gradle': 'versionName "9"'}).version, '1.0.0', 'package.json comes first');
 });
 
