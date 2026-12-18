@@ -50,7 +50,9 @@ export function facts(files, read) {
     // A policy sent by the host (_headers) or carried by the page itself (a <meta> element).
     policy: headers.some(file => /Content-Security-Policy:/i.test(read(file))) || pages.some(file => /<meta[^>]+http-equiv=["']Content-Security-Policy["']/i.test(read(file)))
       // …or set by the code that serves the pages: a worker or a Pages Function.
-      || files.filter(file => /(^|\/)_?worker\.js$|(^|\/)(functions|worker)\/.*\.(js|ts)$/.test(file) && !VENDORED.test(file)).some(file => /headers\.set\(\s*['"]Content-Security-Policy['"]|['"]Content-Security-Policy['"]\s*:/i.test(read(file))),
+      || files.filter(file => /(^|\/)_?worker\.js$|(^|\/)(functions|worker)\/.*\.(js|ts)$/.test(file) && !VENDORED.test(file)).some(file => /headers\.set\(\s*['"]Content-Security-Policy['"]|['"]Content-Security-Policy['"]\s*:/i.test(read(file)))
+      // …or written at build time: a build script that produces the _headers file with its policy.
+      || (builders => builders.some(text => /['"`][^'"`\n]*_headers['"`]/.test(text)) && builders.some(text => /Content-Security-Policy: /.test(text)))(files.filter(file => /^(scripts|tools)\/[^/]+\.(m?js|ts)$/.test(file)).map(file => read(file))),
     agents: files.some(file => /^(AGENTS|CLAUDE)\.md$/.test(file)),
   };
 }
