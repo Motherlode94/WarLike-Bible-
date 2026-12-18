@@ -9,11 +9,11 @@ Le relevé lit la branche par défaut de chaque dépôt telle qu'elle était ce 
 | Règle | Dépôts conformes | Dépôts concernés | Part |
 | --- | ---: | ---: | ---: |
 | README | 55 | 56 | 98 % |
-| Version | 41 | 56 | 73 % |
+| Version | 45 | 56 | 80 % |
 | Tests | 54 | 56 | 96 % |
 | CI | 55 | 56 | 98 % |
-| CSP | 26 | 49 | 53 % |
-| Règles | 23 | 56 | 41 % |
+| CSP | 31 | 49 | 63 % |
+| Règles | 28 | 56 | 50 % |
 
 - **README** : un README d'au moins 400 octets ([règles du dépôt](02-depot.md)).
 - **Version** : une version déclarée dans `package.json` ou `pyproject.toml`.
@@ -30,10 +30,6 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | --- | ---: | ---: | --- | :-: | :-: | :-: | :-: | :-: | :-: | ---: |
 | skills-copilot-codespaces-vscode | 0 | 0 | 2026-12-18 | oui | **non** | **non** | oui | — | **non** | 3 |
 | WarLike-Experience | 112 | 1 | 2026-12-02 | **non** | oui | oui | **non** | — | **non** | 3 |
-| WarLike-Online | 1 349 | 4 | 2026-11-23 | oui | **non** | oui | oui | **non** | **non** | 3 |
-| WarLike-HelianA | 1 377 | 24 | 2026-12-01 | oui | **non** | oui | oui | **non** | **non** | 3 |
-| WARLIKE-ONE | 1 619 | 6 | 2026-11-29 | oui | **non** | oui | oui | **non** | **non** | 3 |
-| WarLike-Rig-Studio | 1 731 | 7 | 2026-11-27 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | CodeDuo-Academy | 1 874 | 10 | 2026-11-10 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Telecom | 2 000 | 8 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Ebook | 2 554 | 15 | 2026-12-18 | oui | **non** | oui | oui | **non** | **non** | 3 |
@@ -50,7 +46,6 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | WarLike-Themes | 781 | 4 | 2026-11-30 | oui | oui | oui | oui | **non** | **non** | 2 |
 | WarLike-Monteur | 1 072 | 8 | 2026-11-30 | oui | oui | oui | oui | **non** | **non** | 2 |
 | WarLike-Business | 1 307 | 12 | 2026-11-30 | oui | **non** | oui | oui | oui | **non** | 2 |
-| WarLike-OSW | 1 744 | 3 | 2026-11-29 | oui | oui | oui | oui | **non** | **non** | 2 |
 | WarLike-Library | 2 061 | 22 | 2026-12-07 | oui | oui | oui | oui | **non** | **non** | 2 |
 | WarLike-ANIMATED | 2 990 | 7 | 2026-12-04 | oui | oui | oui | oui | **non** | **non** | 2 |
 | WarLike-Mail | 11 012 | 10 | 2026-11-23 | oui | oui | oui | oui | **non** | **non** | 2 |
@@ -64,7 +59,7 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | GAME_HUB-v2 | 166 947 | 15 | 2026-12-18 | oui | oui | oui | oui | **non** | oui | 1 |
 | WarLike-Tower | 191 | 1 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Networks | 290 | 7 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
-| WarLike-Bible- | 293 | 2 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
+| WarLike-Bible- | 300 | 2 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
 | WarLike-Academy | 363 | 5 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WAR-MASTER-LAB | 497 | 4 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
 | WarLike-Radio | 513 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
@@ -80,6 +75,11 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | WarLike-Android-Hub | 905 | 2 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Virtual-Idols | 998 | 9 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | Music-Generator | 1 382 | 2 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Online | 1 406 | 5 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-HelianA | 1 415 | 25 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WARLIKE-ONE | 1 665 | 7 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-OSW | 1 744 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Rig-Studio | 1 769 | 8 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Image-to-3D | 4 755 | 17 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | DIVINE-SHADOW | 5 594 | 4 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | GAMEdesign-Course | 8 157 | 4 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
