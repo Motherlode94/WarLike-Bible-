@@ -1,0 +1,10 @@
+# Site statique sur Cloudflare Pages. Convient quand tout le code est dans des fichiers
+# (aucun <script> ni style écrit dans la page, aucun onclick="…").
+# Ajouter seulement ce que l'application utilise : par exemple « microphone=(self) »
+# dans Permissions-Policy, ou « img-src 'self' blob: data: » pour afficher des images importées.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cache-Control: no-cache
