@@ -9,11 +9,11 @@ Le relevé lit la branche par défaut de chaque dépôt telle qu'elle était ce 
 | Règle | Dépôts conformes | Dépôts concernés | Part |
 | --- | ---: | ---: | ---: |
 | README | 56 | 56 | 100 % |
-| Version | 51 | 56 | 91 % |
+| Version | 54 | 56 | 96 % |
 | Tests | 55 | 56 | 98 % |
 | CI | 56 | 56 | 100 % |
-| CSP | 40 | 49 | 82 % |
-| Règles | 38 | 56 | 68 % |
+| CSP | 46 | 49 | 94 % |
+| Règles | 50 | 56 | 89 % |
 
 - **README** : un README d'au moins 400 octets ([règles du dépôt](02-depot.md)).
 - **Version** : une version déclarée dans `package.json` ou `pyproject.toml`.
@@ -30,43 +30,42 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | --- | ---: | ---: | --- | :-: | :-: | :-: | :-: | :-: | :-: | ---: |
 | skills-copilot-codespaces-vscode | 0 | 0 | 2026-12-18 | oui | **non** | **non** | oui | — | **non** | 3 |
 | WAR-Multiverse. | 8 | 1 | 2026-12-08 | oui | **non** | oui | oui | — | **non** | 2 |
-| WarLike-MCP | 262 | 2 | 2026-11-27 | oui | oui | oui | oui | **non** | **non** | 2 |
-| WarLike-Crypte | 381 | 4 | 2026-11-30 | oui | **non** | oui | oui | oui | **non** | 2 |
-| W-Visual-Code | 503 | 2 | 2026-11-17 | oui | oui | oui | oui | **non** | **non** | 2 |
-| WarLike-PDF | 632 | 3 | 2026-11-30 | oui | **non** | oui | oui | oui | **non** | 2 |
-| Warlike-Browser | 746 | 2 | 2026-11-27 | oui | oui | oui | oui | **non** | **non** | 2 |
-| WarLike-Themes | 781 | 4 | 2026-11-30 | oui | oui | oui | oui | **non** | **non** | 2 |
-| WarLike-Business | 1 307 | 12 | 2026-11-30 | oui | **non** | oui | oui | oui | **non** | 2 |
-| WarLike-Mail | 11 012 | 10 | 2026-11-23 | oui | oui | oui | oui | **non** | **non** | 2 |
 | WarLike-Asset-Stores | 16 667 | 42 | 2026-12-12 | oui | oui | oui | oui | **non** | **non** | 2 |
-| WarLike-Server | 19 673 | 44 | 2026-12-11 | oui | oui | oui | oui | **non** | **non** | 2 |
-| WarWebAssembly | 66 | 5 | 2026-11-26 | oui | oui | oui | oui | oui | **non** | 1 |
-| WAR-Multi-Dimension-Framework | 80 | 1 | 2026-12-08 | oui | oui | oui | oui | — | **non** | 1 |
-| WarLike-Gaming | 174 | 3 | 2026-12-11 | oui | oui | oui | oui | oui | **non** | 1 |
-| WarScripts | 262 | 7 | 2026-12-12 | oui | oui | oui | oui | oui | **non** | 1 |
-| WarLike-ANIMATED | 2 990 | 7 | 2026-12-04 | oui | oui | oui | oui | oui | **non** | 1 |
 | multi-funiverse-adventure | 5 978 | 1 | 2026-12-18 | oui | oui | oui | oui | **non** | oui | 1 |
+| WarLike-Mail | 11 012 | 10 | 2026-11-23 | oui | oui | oui | oui | oui | **non** | 1 |
+| WarLike-Server | 19 673 | 44 | 2026-12-11 | oui | oui | oui | oui | oui | **non** | 1 |
 | WarLike-Studio | 44 394 | 394 | 2026-12-18 | oui | oui | oui | oui | oui | **non** | 1 |
 | GAME_HUB-v2 | 166 947 | 15 | 2026-12-18 | oui | oui | oui | oui | **non** | oui | 1 |
+| WarWebAssembly | 66 | 5 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WAR-Multi-Dimension-Framework | 80 | 1 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
+| WarLike-Gaming | 174 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Tower | 191 | 1 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarScripts | 262 | 7 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Networks | 290 | 7 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Bible- | 300 | 2 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
 | WarLike-Experience | 308 | 4 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
+| WarLike-MCP | 309 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Academy | 363 | 5 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Crypte | 433 | 5 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WAR-MASTER-LAB | 497 | 4 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
 | WarLike-Radio | 513 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Records | 527 | 4 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| W-Visual-Code | 552 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Node | 668 | 4 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-PDF | 680 | 4 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Music-Industry-Center | 764 | 4 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-MISC | 785 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Control-Center | 788 | 5 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WAR-A-R | 797 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| Warlike-Browser | 806 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Designer | 819 | 2 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Themes | 825 | 5 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-OSA | 838 | 2 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
 | WarLike-Hub | 875 | 8 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Android-Hub | 905 | 2 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Virtual-Idols | 998 | 9 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Monteur | 1 112 | 9 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Business | 1 307 | 12 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | Music-Generator | 1 382 | 2 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Online | 1 406 | 5 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-HelianA | 1 415 | 25 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
@@ -77,6 +76,7 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | WarLike-Telecom | 2 046 | 9 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Library | 2 106 | 23 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Ebook | 2 638 | 17 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-ANIMATED | 2 990 | 7 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Modeliser | 3 200 | 15 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Chat | 3 205 | 12 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Image-to-3D | 4 755 | 17 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
