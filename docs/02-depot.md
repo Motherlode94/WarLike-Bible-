@@ -11,7 +11,7 @@ Le README répond, dans cet ordre, à quatre questions :
 3. **Comment vérifier une modification** : les commandes de test.
 4. **Ce qui n'est pas fait ou pas vérifié** : les limites connues.
 
-Le journal des versions vit dans `CHANGELOG.md`, pas dans le README. Un README réduit à son titre ne compte pas : six dépôts étaient dans ce cas lors du premier relevé.
+Le journal des versions vit dans `CHANGELOG.md`, pas dans le README. Un README réduit à son titre ne compte pas.
 
 Modèle : [`templates/README.md`](../templates/README.md).
 

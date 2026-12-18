@@ -47,7 +47,7 @@ Un fichier `AGENTS.md` à la racine dit, en une page :
 - les autorisations (WL-PR-005, WL-PR-006) ;
 - les règles de cette bible qu'il adopte, et celles qu'il remplace.
 
-Seuls 2 dépôts sur 55 en avaient un lors du premier relevé. Modèle : [`templates/AGENTS.md`](../templates/AGENTS.md).
+Très peu de dépôts en ont un : voir le [relevé](06-etat-des-depots.md). Modèle : [`templates/AGENTS.md`](../templates/AGENTS.md).
 
 ## WL-WORK-004 — Maintenir le README et la version (repris)
 
