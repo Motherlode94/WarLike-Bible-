@@ -9,11 +9,11 @@ Le relevé lit la branche par défaut de chaque dépôt telle qu'elle était ce 
 | Règle | Dépôts conformes | Dépôts concernés | Part |
 | --- | ---: | ---: | ---: |
 | README | 55 | 56 | 98 % |
-| Version | 45 | 56 | 80 % |
-| Tests | 54 | 56 | 96 % |
+| Version | 49 | 56 | 88 % |
+| Tests | 55 | 56 | 98 % |
 | CI | 55 | 56 | 98 % |
-| CSP | 31 | 49 | 63 % |
-| Règles | 28 | 56 | 50 % |
+| CSP | 35 | 49 | 71 % |
+| Règles | 33 | 56 | 59 % |
 
 - **README** : un README d'au moins 400 octets ([règles du dépôt](02-depot.md)).
 - **Version** : une version déclarée dans `package.json` ou `pyproject.toml`.
@@ -30,12 +30,7 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | --- | ---: | ---: | --- | :-: | :-: | :-: | :-: | :-: | :-: | ---: |
 | skills-copilot-codespaces-vscode | 0 | 0 | 2026-12-18 | oui | **non** | **non** | oui | — | **non** | 3 |
 | WarLike-Experience | 112 | 1 | 2026-12-02 | **non** | oui | oui | **non** | — | **non** | 3 |
-| CodeDuo-Academy | 1 874 | 10 | 2026-11-10 | oui | **non** | oui | oui | **non** | **non** | 3 |
-| WarLike-Telecom | 2 000 | 8 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
-| WarLike-Ebook | 2 554 | 15 | 2026-12-18 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Modeliser | 3 155 | 14 | 2026-12-13 | oui | **non** | oui | oui | **non** | **non** | 3 |
-| WarLike-Chat | 3 167 | 11 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
-| multi-funiverse-adventure | 5 882 | 0 | 2026-11-01 | oui | oui | **non** | oui | **non** | **non** | 3 |
 | WarLike-Heart | 6 463 | 143 | 2026-11-27 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WAR-Multiverse. | 8 | 1 | 2026-12-08 | oui | **non** | oui | oui | — | **non** | 2 |
 | WarLike-MCP | 262 | 2 | 2026-11-27 | oui | oui | oui | oui | **non** | **non** | 2 |
@@ -55,6 +50,7 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | WAR-Multi-Dimension-Framework | 80 | 1 | 2026-12-08 | oui | oui | oui | oui | — | **non** | 1 |
 | WarLike-Gaming | 174 | 3 | 2026-12-11 | oui | oui | oui | oui | oui | **non** | 1 |
 | WarScripts | 262 | 7 | 2026-12-12 | oui | oui | oui | oui | oui | **non** | 1 |
+| multi-funiverse-adventure | 5 978 | 1 | 2026-12-18 | oui | oui | oui | oui | **non** | oui | 1 |
 | WarLike-Studio | 44 394 | 394 | 2026-12-18 | oui | oui | oui | oui | oui | **non** | 1 |
 | GAME_HUB-v2 | 166 947 | 15 | 2026-12-18 | oui | oui | oui | oui | **non** | oui | 1 |
 | WarLike-Tower | 191 | 1 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
@@ -80,6 +76,10 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | WARLIKE-ONE | 1 665 | 7 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-OSW | 1 744 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Rig-Studio | 1 769 | 8 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| CodeDuo-Academy | 1 930 | 11 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Telecom | 2 046 | 9 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Ebook | 2 638 | 17 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Chat | 3 205 | 12 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Image-to-3D | 4 755 | 17 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | DIVINE-SHADOW | 5 594 | 4 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | GAMEdesign-Course | 8 157 | 4 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
