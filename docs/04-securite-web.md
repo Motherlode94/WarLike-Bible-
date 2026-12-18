@@ -12,7 +12,7 @@ La page n'exécute que son propre code. La politique est envoyée par l'héberge
 - Si des empreintes sont utilisées, un outil les recalcule et un test échoue quand elles ne correspondent plus à la page.
 - `frame-ancestors` n'est fixé qu'après avoir vérifié qu'aucune autre application WarLike n'affiche celle-ci dans un cadre.
 
-Seuls 8 des 46 dépôts qui ont une page avaient une politique lors du premier relevé. Modèle : [`templates/_headers`](../templates/_headers).
+C'est la règle la moins suivie parmi les dépôts qui servent une page : voir le [relevé](06-etat-des-depots.md). Modèle : [`templates/_headers`](../templates/_headers).
 
 ## WL-WEB-002 — Le texte reste du texte (proposé)
 

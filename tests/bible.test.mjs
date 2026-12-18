@@ -42,14 +42,11 @@ test('the audit measures rules that the chapters describe', () => {
   }
 });
 
-test('the state page is the generated one and the figures quoted in the chapters match it', () => {
+test('the state page is the generated one, and the chapters quote no figure that would go stale', () => {
   const state = read('docs/06-etat-des-depots.md');
   assert.match(state, /Page générée/);
-  const row = label => state.match(new RegExp(`^\\| ${label} \\| (\\d+) \\| (\\d+) \\|`, 'm')).slice(1).map(Number);
-  const [policyMet, policyOf] = row('CSP'), [agentsMet, agentsOf] = row('Règles'), [readmeMet, readmeOf] = row('README');
-  assert.ok(read('docs/04-securite-web.md').includes(`${policyMet} des ${policyOf} dépôts`));
-  assert.ok(read('docs/05-travail.md').includes(`${agentsMet} dépôts sur ${agentsOf}`));
-  assert.ok(read('docs/02-depot.md').includes(`${['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf'][readmeOf - readmeMet]} dépôts étaient`.replace(/^./, c => c.toUpperCase())) || read('docs/02-depot.md').includes(`${['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf'][readmeOf - readmeMet]} dépôts étaient`));
+  assert.match(state, /^\| CSP \| \d+ \| \d+ \| \d+ % \|$/m);
+  for (const file of chapters) assert.doesNotMatch(read(file), /\d+ (des \d+ dépôts|dépôts sur \d+)|premier relevé/, file);
 });
 
 test('the version is written once and the README quotes the same', () => {

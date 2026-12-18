@@ -1,6 +1,6 @@
 # État des dépôts
 
-Relevé du 2026-12-18 sur 56 dépôts, dont 1 vide, par `tools/audit.mjs`. **Page générée : ne pas la modifier à la main.**
+Relevé du 2026-12-18 sur 56 dépôts, par `tools/audit.mjs`. **Page générée : ne pas la modifier à la main.**
 
 Le relevé lit la branche par défaut de chaque dépôt telle qu'elle était ce jour-là. Il ne voit pas les pull requests ouvertes, et ne juge ni la qualité du code ni celle des tests : seulement la présence de ce que les règles demandent.
 
@@ -8,12 +8,12 @@ Le relevé lit la branche par défaut de chaque dépôt telle qu'elle était ce 
 
 | Règle | Dépôts conformes | Dépôts concernés | Part |
 | --- | ---: | ---: | ---: |
-| README | 49 | 55 | 89 % |
-| Version | 19 | 55 | 35 % |
-| Tests | 46 | 55 | 84 % |
-| CI | 52 | 55 | 95 % |
-| CSP | 8 | 46 | 17 % |
-| Règles | 2 | 55 | 4 % |
+| README | 53 | 56 | 95 % |
+| Version | 24 | 56 | 43 % |
+| Tests | 49 | 56 | 88 % |
+| CI | 55 | 56 | 98 % |
+| CSP | 11 | 48 | 23 % |
+| Règles | 3 | 56 | 5 % |
 
 - **README** : un README d'au moins 400 octets ([règles du dépôt](02-depot.md)).
 - **Version** : une version déclarée dans `package.json` ou `pyproject.toml`.
@@ -28,16 +28,12 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 
 | Dépôt | Lignes de code | Tests | Dernier commit | README | Version | Tests | CI | CSP | Règles | Manques |
 | --- | ---: | ---: | --- | :-: | :-: | :-: | :-: | :-: | :-: | ---: |
-| WarLike-Designer | 0 | 0 | 2026-12-07 | **non** | **non** | **non** | **non** | — | **non** | 5 |
-| WarLike-MISC | 375 | 0 | 2026-11-30 | oui | **non** | **non** | **non** | **non** | **non** | 5 |
 | WarLike-Android-Hub | 635 | 0 | 2026-11-23 | oui | **non** | **non** | oui | **non** | **non** | 4 |
 | Music-Generator | 1 010 | 0 | 2026-11-01 | **non** | **non** | **non** | oui | — | **non** | 4 |
 | DIVINE-SHADOW | 5 142 | 0 | 2026-11-06 | oui | **non** | **non** | oui | **non** | **non** | 4 |
 | GAMEdesign-Course | 7 787 | 0 | 2026-11-01 | oui | **non** | **non** | oui | **non** | **non** | 4 |
 | GAME_HUB-v2 | 166 747 | 12 | 2026-11-12 | **non** | **non** | oui | oui | **non** | **non** | 4 |
 | skills-copilot-codespaces-vscode | 0 | 0 | 2026-11-27 | oui | **non** | **non** | oui | — | **non** | 3 |
-| WAR-A-R | 2 | 1 | 2026-11-27 | **non** | **non** | oui | oui | — | **non** | 3 |
-| WAR-MASTER-LAB | 26 | 1 | 2026-11-27 | **non** | **non** | oui | oui | — | **non** | 3 |
 | WarLike-Experience | 112 | 1 | 2026-12-02 | **non** | oui | oui | **non** | — | **non** | 3 |
 | WarLike-Tower | 191 | 1 | 2026-11-27 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Networks | 252 | 6 | 2026-11-27 | oui | **non** | oui | oui | **non** | **non** | 3 |
@@ -81,7 +77,11 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | WAR-Multi-Dimension-Framework | 80 | 1 | 2026-12-08 | oui | oui | oui | oui | — | **non** | 1 |
 | WarLike-Gaming | 174 | 3 | 2026-12-11 | oui | oui | oui | oui | oui | **non** | 1 |
 | WarScripts | 262 | 7 | 2026-12-12 | oui | oui | oui | oui | oui | **non** | 1 |
-| WarLike-Bible- | 0 | 0 | vide | · | · | · | · | · | · | vide |
-| WarLike-Image-to-3D | 4 411 | 14 | 2026-12-17 | oui | oui | oui | oui | oui | oui | 0 |
+| WAR-MASTER-LAB | 497 | 4 | 2026-12-18 | oui | oui | oui | oui | — | **non** | 1 |
+| WarLike-MISC | 785 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | **non** | 1 |
+| WAR-A-R | 797 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | **non** | 1 |
+| WarLike-Designer | 819 | 2 | 2026-12-18 | oui | oui | oui | oui | oui | **non** | 1 |
+| WarLike-Bible- | 277 | 2 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
+| WarLike-Image-to-3D | 4 755 | 17 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Engine | 151 797 | 622 | 2026-12-17 | oui | oui | oui | oui | oui | oui | 0 |
 
