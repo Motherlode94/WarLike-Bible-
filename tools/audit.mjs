@@ -10,7 +10,8 @@ import {pathToFileURL} from 'node:url';
 
 const CODE = new Set(['.js', '.mjs', '.ts', '.tsx', '.jsx', '.py', '.cs', '.cpp', '.h', '.c', '.rs', '.go', '.kt', '.java', '.html', '.css', '.gd', '.lua', '.swift', '.sh', '.ps1', '.vue', '.svelte']);
 const VENDORED = /(^|\/)(vendor|node_modules|third_party|dist\/vendor)\//;
-const TEST = /(^|\/)(tests?|__tests__|spec)\/|\.test\.|\.spec\.|(^|\/)test_[^/]*\.py$/;
+// Android projects keep their tests under src/test (JVM) and src/androidTest (device or emulator).
+const TEST = /(^|\/)(tests?|__tests__|spec|androidTest)\/|\.test\.|\.spec\.|(^|\/)test_[^/]*\.py$/;
 
 // The rules, in the order of docs/. Each takes the facts gathered about one repository.
 export const RULES = [
@@ -31,6 +32,10 @@ export function facts(files, read) {
   }
   // A version kept in code and read by the packaging (the Python packages here do this) counts too.
   if (version === null && files.includes('pyproject.toml') && /dynamic\s*=\s*\[[^\]]*"version"/.test(read('pyproject.toml'))) version = 'dynamique';
+  // An Android application declares its version in its Gradle build file.
+  for (const file of files.filter(file => /(^|\/)build\.gradle(\.kts)?$/.test(file))) {
+    if (version === null) version = read(file).match(/versionName\s*=?\s*["']([^"']+)["']/)?.[1] ?? null;
+  }
   const headers = files.filter(file => path.basename(file) === '_headers');
   const pages = files.filter(file => /(^|\/)index\.html$/.test(file) && !VENDORED.test(file) && !TEST.test(file));
   return {

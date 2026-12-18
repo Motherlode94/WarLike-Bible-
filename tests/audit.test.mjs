@@ -48,6 +48,15 @@ test('versions are read from package.json and pyproject.toml, including dynamic 
   assert.equal(gather({'package.json': '{"name": "x"}'}).version, null);
 });
 
+test('an Android project is read as one: version in Gradle, tests under androidTest', () => {
+  const f = gather({'app/build.gradle.kts': 'android {\n  defaultConfig {\n    versionCode = 1\n    versionName = "0.1.0"\n  }\n}', 'app/src/androidTest/java/x/SmokeTest.kt': 'x', 'app/src/main/java/x/Main.kt': 'a'});
+  assert.equal(f.version, '0.1.0');
+  assert.equal(f.tests, 1);
+  assert.equal(gather({'app/build.gradle': "versionName '2.3'"}).version, '2.3');
+  assert.equal(gather({'build.gradle.kts': 'plugins { }'}).version, null);
+  assert.equal(gather({'package.json': '{"version": "1.0.0"}', 'android/build.gradle': 'versionName "9"'}).version, '1.0.0', 'package.json comes first');
+});
+
 test('vendored code is not counted and tests are recognised by place or name', () => {
   const f = gather({'src/a.js': '1\n2\n3', 'vendor/big.js': '1\n'.repeat(500), 'tests/x.mjs': '', 'lib/y.test.js': '', 'test_z.py': '', 'src/contest.js': ''});
   assert.equal(f.lines, 3 + 1 + 1 + 1 + 1);

@@ -9,8 +9,8 @@ Le relevé lit la branche par défaut de chaque dépôt telle qu'elle était ce 
 | Règle | Dépôts conformes | Dépôts concernés | Part |
 | --- | ---: | ---: | ---: |
 | README | 53 | 56 | 95 % |
-| Version | 24 | 56 | 43 % |
-| Tests | 49 | 56 | 88 % |
+| Version | 27 | 56 | 48 % |
+| Tests | 51 | 56 | 91 % |
 | CI | 55 | 56 | 98 % |
 | CSP | 12 | 48 | 25 % |
 | Règles | 7 | 56 | 13 % |
@@ -28,7 +28,6 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 
 | Dépôt | Lignes de code | Tests | Dernier commit | README | Version | Tests | CI | CSP | Règles | Manques |
 | --- | ---: | ---: | --- | :-: | :-: | :-: | :-: | :-: | :-: | ---: |
-| WarLike-Android-Hub | 635 | 0 | 2026-11-23 | oui | **non** | **non** | oui | **non** | **non** | 4 |
 | Music-Generator | 1 010 | 0 | 2026-11-01 | **non** | **non** | **non** | oui | — | **non** | 4 |
 | DIVINE-SHADOW | 5 142 | 0 | 2026-11-06 | oui | **non** | **non** | oui | **non** | **non** | 4 |
 | GAMEdesign-Course | 7 787 | 0 | 2026-11-01 | oui | **non** | **non** | oui | **non** | **non** | 4 |
@@ -40,11 +39,9 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | WarLike-Academy | 325 | 4 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Radio | 475 | 2 | 2026-11-27 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Records | 483 | 3 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
-| WarLike-OSA | 568 | 0 | 2026-11-23 | oui | **non** | **non** | oui | — | **non** | 3 |
 | WarLike-Node | 627 | 3 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Music-Industry-Center | 726 | 3 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Control-Center | 735 | 4 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
-| WarLike-Hub | 837 | 7 | 2026-11-28 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Virtual-Idols | 960 | 8 | 2026-11-27 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Online | 1 349 | 4 | 2026-11-23 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-HelianA | 1 377 | 24 | 2026-12-01 | oui | **non** | oui | oui | **non** | **non** | 3 |
@@ -63,8 +60,10 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | WarLike-Crypte | 381 | 4 | 2026-11-30 | oui | **non** | oui | oui | oui | **non** | 2 |
 | W-Visual-Code | 503 | 2 | 2026-11-17 | oui | oui | oui | oui | **non** | **non** | 2 |
 | WarLike-PDF | 632 | 3 | 2026-11-30 | oui | **non** | oui | oui | oui | **non** | 2 |
+| WarLike-Android-Hub | 635 | 1 | 2026-11-23 | oui | oui | oui | oui | **non** | **non** | 2 |
 | Warlike-Browser | 746 | 2 | 2026-11-27 | oui | oui | oui | oui | **non** | **non** | 2 |
 | WarLike-Themes | 781 | 4 | 2026-11-30 | oui | oui | oui | oui | **non** | **non** | 2 |
+| WarLike-Hub | 837 | 7 | 2026-11-28 | oui | oui | oui | oui | **non** | **non** | 2 |
 | WarLike-Monteur | 1 072 | 8 | 2026-11-30 | oui | oui | oui | oui | **non** | **non** | 2 |
 | WarLike-Business | 1 307 | 12 | 2026-11-30 | oui | **non** | oui | oui | oui | **non** | 2 |
 | WarLike-Library | 2 061 | 22 | 2026-12-07 | oui | oui | oui | oui | **non** | **non** | 2 |
@@ -76,6 +75,7 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | WAR-Multi-Dimension-Framework | 80 | 1 | 2026-12-08 | oui | oui | oui | oui | — | **non** | 1 |
 | WarLike-Gaming | 174 | 3 | 2026-12-11 | oui | oui | oui | oui | oui | **non** | 1 |
 | WarScripts | 262 | 7 | 2026-12-12 | oui | oui | oui | oui | oui | **non** | 1 |
+| WarLike-OSA | 568 | 1 | 2026-11-23 | oui | oui | oui | oui | — | **non** | 1 |
 | WarLike-Studio | 44 394 | 394 | 2026-12-18 | oui | oui | oui | oui | oui | **non** | 1 |
 | WarLike-Bible- | 274 | 2 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
 | WAR-MASTER-LAB | 497 | 4 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
