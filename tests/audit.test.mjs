@@ -40,6 +40,9 @@ test('the security policy rule only concerns repositories that serve a page', ()
   assert.ok(verdict(gather({'index.html': '<meta http-equiv="Content-Security-Policy" content="default-src \'self\'">'})).met.includes('policy'));
   assert.ok(verdict(gather({'index.html': '<p>', '_headers': '/*\n  X-Frame-Options: DENY'})).missing.includes('policy'), 'a _headers file without a policy');
   assert.ok(verdict(gather({'vendor/lib/index.html': '<p>'})).notApplicable.includes('policy'), 'a vendored page is not the application');
+  assert.ok(verdict(gather({'index.html': '<p>', '_worker.js': "headers.set('Content-Security-Policy', \"default-src 'self'\")"})).met.includes('policy'), 'a policy set by the worker');
+  assert.ok(verdict(gather({'index.html': '<p>', 'functions/_middleware.js': "return new Response(body, {headers: {'Content-Security-Policy': policy}})"})).met.includes('policy'), 'a policy set by a function');
+  assert.ok(verdict(gather({'index.html': '<p>', '_worker.js': '// TODO Content-Security-Policy'})).missing.includes('policy'), 'a mention in a comment is not a policy');
 });
 
 test('versions are read from package.json and pyproject.toml, including dynamic ones', () => {

@@ -44,7 +44,9 @@ export function facts(files, read) {
     readmeBytes: readme ? Buffer.byteLength(read(readme)) : 0, version,
     web: pages.length > 0,
     // A policy sent by the host (_headers) or carried by the page itself (a <meta> element).
-    policy: headers.some(file => /Content-Security-Policy:/i.test(read(file))) || pages.some(file => /<meta[^>]+http-equiv=["']Content-Security-Policy["']/i.test(read(file))),
+    policy: headers.some(file => /Content-Security-Policy:/i.test(read(file))) || pages.some(file => /<meta[^>]+http-equiv=["']Content-Security-Policy["']/i.test(read(file)))
+      // …or set by the code that serves the pages: a Pages worker or a Pages Function.
+      || files.filter(file => /(^|\/)_worker\.js$|(^|\/)functions\/.*\.(js|ts)$/.test(file) && !VENDORED.test(file)).some(file => /headers\.set\(\s*['"]Content-Security-Policy['"]|['"]Content-Security-Policy['"]\s*:/i.test(read(file))),
     agents: files.some(file => /^(AGENTS|CLAUDE)\.md$/.test(file)),
   };
 }
