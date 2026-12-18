@@ -1,0 +1,12 @@
+{
+  "name": "warlike-bible",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bible de production WarLike : règles communes et relevé de l'état des dépôts",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "audit": "node tools/audit.mjs"
+  }
+}
