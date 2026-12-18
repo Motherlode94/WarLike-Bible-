@@ -9,11 +9,11 @@ Le relevé lit la branche par défaut de chaque dépôt telle qu'elle était ce 
 | Règle | Dépôts conformes | Dépôts concernés | Part |
 | --- | ---: | ---: | ---: |
 | README | 55 | 56 | 98 % |
-| Version | 31 | 56 | 55 % |
+| Version | 36 | 56 | 64 % |
 | Tests | 54 | 56 | 96 % |
 | CI | 55 | 56 | 98 % |
-| CSP | 17 | 49 | 35 % |
-| Règles | 13 | 56 | 23 % |
+| CSP | 21 | 49 | 43 % |
+| Règles | 18 | 56 | 32 % |
 
 - **README** : un README d'au moins 400 octets ([règles du dépôt](02-depot.md)).
 - **Version** : une version déclarée dans `package.json` ou `pyproject.toml`.
@@ -30,10 +30,6 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | --- | ---: | ---: | --- | :-: | :-: | :-: | :-: | :-: | :-: | ---: |
 | skills-copilot-codespaces-vscode | 0 | 0 | 2026-12-18 | oui | **non** | **non** | oui | — | **non** | 3 |
 | WarLike-Experience | 112 | 1 | 2026-12-02 | **non** | oui | oui | **non** | — | **non** | 3 |
-| WarLike-Networks | 252 | 6 | 2026-11-27 | oui | **non** | oui | oui | **non** | **non** | 3 |
-| WarLike-Academy | 325 | 4 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
-| WarLike-Radio | 475 | 2 | 2026-11-27 | oui | **non** | oui | oui | **non** | **non** | 3 |
-| WarLike-Records | 483 | 3 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Node | 627 | 3 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Music-Industry-Center | 726 | 3 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Control-Center | 735 | 4 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
@@ -51,7 +47,6 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | multi-funiverse-adventure | 5 882 | 0 | 2026-11-01 | oui | oui | **non** | oui | **non** | **non** | 3 |
 | WarLike-Heart | 6 463 | 143 | 2026-11-27 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WAR-Multiverse. | 8 | 1 | 2026-12-08 | oui | **non** | oui | oui | — | **non** | 2 |
-| WarLike-Tower | 191 | 1 | 2026-11-27 | oui | **non** | oui | oui | oui | **non** | 2 |
 | WarLike-MCP | 262 | 2 | 2026-11-27 | oui | oui | oui | oui | **non** | **non** | 2 |
 | WarLike-Crypte | 381 | 4 | 2026-11-30 | oui | **non** | oui | oui | oui | **non** | 2 |
 | W-Visual-Code | 503 | 2 | 2026-11-17 | oui | oui | oui | oui | **non** | **non** | 2 |
@@ -72,8 +67,13 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | WarScripts | 262 | 7 | 2026-12-12 | oui | oui | oui | oui | oui | **non** | 1 |
 | WarLike-Studio | 44 394 | 394 | 2026-12-18 | oui | oui | oui | oui | oui | **non** | 1 |
 | GAME_HUB-v2 | 166 947 | 15 | 2026-12-18 | oui | oui | oui | oui | **non** | oui | 1 |
-| WarLike-Bible- | 288 | 2 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
+| WarLike-Tower | 191 | 1 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Networks | 290 | 7 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Bible- | 293 | 2 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
+| WarLike-Academy | 363 | 5 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WAR-MASTER-LAB | 497 | 4 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
+| WarLike-Radio | 513 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Records | 527 | 4 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-MISC | 785 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WAR-A-R | 797 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Designer | 819 | 2 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
