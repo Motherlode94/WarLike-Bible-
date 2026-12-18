@@ -12,8 +12,8 @@ Le relevé lit la branche par défaut de chaque dépôt telle qu'elle était ce 
 | Version | 24 | 56 | 43 % |
 | Tests | 49 | 56 | 88 % |
 | CI | 55 | 56 | 98 % |
-| CSP | 11 | 48 | 23 % |
-| Règles | 3 | 56 | 5 % |
+| CSP | 12 | 48 | 25 % |
+| Règles | 7 | 56 | 13 % |
 
 - **README** : un README d'au moins 400 octets ([règles du dépôt](02-depot.md)).
 - **Version** : une version déclarée dans `package.json` ou `pyproject.toml`.
@@ -33,7 +33,7 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | DIVINE-SHADOW | 5 142 | 0 | 2026-11-06 | oui | **non** | **non** | oui | **non** | **non** | 4 |
 | GAMEdesign-Course | 7 787 | 0 | 2026-11-01 | oui | **non** | **non** | oui | **non** | **non** | 4 |
 | GAME_HUB-v2 | 166 747 | 12 | 2026-11-12 | **non** | **non** | oui | oui | **non** | **non** | 4 |
-| skills-copilot-codespaces-vscode | 0 | 0 | 2026-11-27 | oui | **non** | **non** | oui | — | **non** | 3 |
+| skills-copilot-codespaces-vscode | 0 | 0 | 2026-12-18 | oui | **non** | **non** | oui | — | **non** | 3 |
 | WarLike-Experience | 112 | 1 | 2026-12-02 | **non** | oui | oui | **non** | — | **non** | 3 |
 | WarLike-Tower | 191 | 1 | 2026-11-27 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Networks | 252 | 6 | 2026-11-27 | oui | **non** | oui | oui | **non** | **non** | 3 |
@@ -53,7 +53,7 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | WarLike-OSW | 1 744 | 3 | 2026-11-29 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | CodeDuo-Academy | 1 874 | 10 | 2026-11-10 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Telecom | 2 000 | 8 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
-| WarLike-Ebook | 2 554 | 15 | 2026-12-17 | oui | **non** | oui | oui | **non** | **non** | 3 |
+| WarLike-Ebook | 2 554 | 15 | 2026-12-18 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Modeliser | 3 155 | 14 | 2026-12-13 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | WarLike-Chat | 3 167 | 11 | 2026-11-30 | oui | **non** | oui | oui | **non** | **non** | 3 |
 | multi-funiverse-adventure | 5 882 | 0 | 2026-11-01 | oui | oui | **non** | oui | **non** | **non** | 3 |
@@ -72,16 +72,16 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | WarLike-Mail | 11 012 | 10 | 2026-11-23 | oui | oui | oui | oui | **non** | **non** | 2 |
 | WarLike-Asset-Stores | 16 667 | 42 | 2026-12-12 | oui | oui | oui | oui | **non** | **non** | 2 |
 | WarLike-Server | 19 673 | 44 | 2026-12-11 | oui | oui | oui | oui | **non** | **non** | 2 |
-| WarLike-Studio | 44 090 | 387 | 2026-12-15 | oui | oui | oui | oui | **non** | **non** | 2 |
 | WarWebAssembly | 66 | 5 | 2026-11-26 | oui | oui | oui | oui | oui | **non** | 1 |
 | WAR-Multi-Dimension-Framework | 80 | 1 | 2026-12-08 | oui | oui | oui | oui | — | **non** | 1 |
 | WarLike-Gaming | 174 | 3 | 2026-12-11 | oui | oui | oui | oui | oui | **non** | 1 |
 | WarScripts | 262 | 7 | 2026-12-12 | oui | oui | oui | oui | oui | **non** | 1 |
-| WAR-MASTER-LAB | 497 | 4 | 2026-12-18 | oui | oui | oui | oui | — | **non** | 1 |
-| WarLike-MISC | 785 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | **non** | 1 |
-| WAR-A-R | 797 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | **non** | 1 |
-| WarLike-Designer | 819 | 2 | 2026-12-18 | oui | oui | oui | oui | oui | **non** | 1 |
-| WarLike-Bible- | 277 | 2 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
+| WarLike-Studio | 44 394 | 394 | 2026-12-18 | oui | oui | oui | oui | oui | **non** | 1 |
+| WarLike-Bible- | 274 | 2 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
+| WAR-MASTER-LAB | 497 | 4 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
+| WarLike-MISC | 785 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WAR-A-R | 797 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Designer | 819 | 2 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Image-to-3D | 4 755 | 17 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Engine | 151 797 | 622 | 2026-12-17 | oui | oui | oui | oui | oui | oui | 0 |
 
