@@ -9,11 +9,11 @@ Le relevé lit la branche par défaut de chaque dépôt telle qu'elle était ce 
 | Règle | Dépôts conformes | Dépôts concernés | Part |
 | --- | ---: | ---: | ---: |
 | README | 56 | 56 | 100 % |
-| Version | 54 | 56 | 96 % |
+| Version | 55 | 56 | 98 % |
 | Tests | 55 | 56 | 98 % |
 | CI | 56 | 56 | 100 % |
-| CSP | 46 | 49 | 94 % |
-| Règles | 50 | 56 | 89 % |
+| CSP | 48 | 49 | 98 % |
+| Règles | 55 | 56 | 98 % |
 
 - **README** : un README d'au moins 400 octets ([règles du dépôt](02-depot.md)).
 - **Version** : une version déclarée dans `package.json` ou `pyproject.toml`.
@@ -29,13 +29,8 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | Dépôt | Lignes de code | Tests | Dernier commit | README | Version | Tests | CI | CSP | Règles | Manques |
 | --- | ---: | ---: | --- | :-: | :-: | :-: | :-: | :-: | :-: | ---: |
 | skills-copilot-codespaces-vscode | 0 | 0 | 2026-12-18 | oui | **non** | **non** | oui | — | **non** | 3 |
-| WAR-Multiverse. | 8 | 1 | 2026-12-08 | oui | **non** | oui | oui | — | **non** | 2 |
-| WarLike-Asset-Stores | 16 667 | 42 | 2026-12-12 | oui | oui | oui | oui | **non** | **non** | 2 |
-| multi-funiverse-adventure | 5 978 | 1 | 2026-12-18 | oui | oui | oui | oui | **non** | oui | 1 |
-| WarLike-Mail | 11 012 | 10 | 2026-11-23 | oui | oui | oui | oui | oui | **non** | 1 |
-| WarLike-Server | 19 673 | 44 | 2026-12-11 | oui | oui | oui | oui | oui | **non** | 1 |
-| WarLike-Studio | 44 394 | 394 | 2026-12-18 | oui | oui | oui | oui | oui | **non** | 1 |
 | GAME_HUB-v2 | 166 947 | 15 | 2026-12-18 | oui | oui | oui | oui | **non** | oui | 1 |
+| WAR-Multiverse. | 9 | 1 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
 | WarWebAssembly | 66 | 5 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WAR-Multi-Dimension-Framework | 80 | 1 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
 | WarLike-Gaming | 174 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
@@ -43,8 +38,8 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | WarScripts | 262 | 7 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Networks | 290 | 7 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Bible- | 300 | 2 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
-| WarLike-Experience | 308 | 4 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
 | WarLike-MCP | 309 | 3 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Experience | 350 | 5 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
 | WarLike-Academy | 363 | 5 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Crypte | 433 | 5 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WAR-MASTER-LAB | 497 | 4 | 2026-12-18 | oui | oui | oui | oui | — | oui | 0 |
@@ -81,7 +76,12 @@ Les dépôts auxquels il manque le plus de choses sont en tête.
 | WarLike-Chat | 3 205 | 12 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Image-to-3D | 4 755 | 17 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | DIVINE-SHADOW | 5 594 | 4 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| multi-funiverse-adventure | 6 053 | 1 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Heart | 6 522 | 144 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | GAMEdesign-Course | 8 157 | 4 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Mail | 11 012 | 10 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Asset-Stores | 16 718 | 43 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Server | 19 673 | 44 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
+| WarLike-Studio | 44 394 | 394 | 2026-12-18 | oui | oui | oui | oui | oui | oui | 0 |
 | WarLike-Engine | 151 797 | 622 | 2026-12-17 | oui | oui | oui | oui | oui | oui | 0 |
 
