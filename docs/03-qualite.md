@@ -41,3 +41,36 @@ Toute description de changement distingue trois choses :
 | **À savoir** | Ce qui change pour l'utilisateur, les limites, les choix discutables |
 
 Un essai fait à la main une seule fois n'est pas dans la CI : on l'écrit.
+
+## WL-STATUS-001 — Non vérifié n'est pas réussi (proposé)
+
+Un indicateur (CI, connecteur, site, déploiement, règle) a au moins trois états distincts : **vérifié et correct**, **vérifié et en défaut**, **non vérifié**. Ils ne se confondent jamais.
+
+- « 0 en échec » ne s'affiche que si des éléments ont réellement été lus ; on dit combien ne l'ont pas été.
+- « Aucune exécution » ou « aucun workflow » (constaté) n'est pas « non vérifié » (pas lu), et aucun des deux n'est une réussite.
+- « Opérationnel » exige une preuve réelle, datée et récente, faite avec la configuration actuelle (un secret changé rend la preuve caduque).
+- Un état inconnu reçu d'une autre source s'affiche « non vérifié ».
+- Une liste lue en partie (pagination interrompue, budget de requêtes atteint) le dit : un élément absent d'une liste incomplète est « non trouvé », pas « absent ».
+
+Origine : CC.03 de WarLike Control Center, où toutes les CI non vérifiées étaient comptées comme « 0 en échec » ; WL-HONEST-001.
+
+## WL-STATUS-002 — Réseau, HTTP, santé et déploiement sont quatre mesures (proposé)
+
+- **Réponse réseau** : un navigateur en `no-cors` reçoit une réponse opaque ; elle ne prouve ni le code HTTP ni que l'application fonctionne.
+- **Disponibilité HTTP** : un code de statut réel, obtenu côté serveur.
+- **Santé fonctionnelle** : un point de santé déclaré (par exemple `/api/health`) qui répond en JSON ; une page HTML servie à sa place n'est pas une API saine.
+- **État du déploiement** : lu chez l'hébergeur (Cloudflare) ; tant qu'il n'est pas lu, il est « non vérifié ».
+- L'adresse d'un déploiement vient d'un **registre des déploiements déclarés** (aujourd'hui le catalogue du Hub dans WarLike-Server), jamais du nom du dépôt. Le lien entre un déploiement et un dépôt est une proposition tant que le propriétaire ne l'a pas confirmé.
+
+Origine : CC.03 de WarLike Control Center, où les adresses `*.pages.dev` étaient construites à partir des noms de dépôts (`warlike-bible.pages.dev`, `warlike_desktop.pages.dev`…) alors que le Hub déclare d'autres adresses (`game-hub-v2`, `w-visual-code`, `warlike-asset-stores`).
+
+## WL-INV-001 — Les périmètres se comparent, ils ne se supposent pas (proposé)
+
+Les dépôts GitHub accessibles, les applications déclarées dans le Hub et les dépôts référencés dans Linear sont trois ensembles différents.
+
+- Chaque ensemble est compté séparément, avec sa source et sa date de lecture.
+- Une source non lue donne « non vérifié », jamais « absent ».
+- L'inventaire GitHub se fait avec une lecture authentifiée : l'API publique ne voit pas les dépôts privés (WarLike_DeskTop) et un filtre sur le préfixe « WarLike » oublie WarScripts et WarWebAssembly.
+- Les écarts sont listés (dépôt sans déploiement déclaré, déploiement sans dépôt identifié, dépôt cité par Linear mais inaccessible), pas corrigés automatiquement.
+
+Origine : CC.03 de WarLike Control Center.

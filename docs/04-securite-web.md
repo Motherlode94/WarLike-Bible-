@@ -48,3 +48,34 @@ Origine : des modules chargés sous deux adresses dans WarLike-Studio, où ces s
 ## WL-WEB-007 — Les autorisations se demandent au moment de s'en servir (proposé)
 
 Microphone, MIDI, caméra, fichiers : la demande suit un geste de l'utilisateur, l'usage s'arrête quand il quitte la fonction, et un refus laisse l'application utilisable. L'en-tête `Permissions-Policy` ferme ce que l'application n'utilise pas.
+
+## WL-AUTH-001 — WarLike Server décide des identités et des droits (proposé)
+
+- WarLike Server est la seule autorité : comptes, rôles, permissions et révocations sont relus dans sa base à chaque requête. Une identité, un rôle ou une liste de projets envoyés par un navigateur ne valent rien.
+- **Refus par défaut** : une action absente de la liste des actions connues est refusée, quel que soit le rôle. Les droits se vérifient par utilisateur, par projet et par action, côté serveur.
+- Personne ne s'attribue de droits : seul le propriétaire attribue un accès, jamais à lui-même, et la base l'interdit aussi.
+- Un changement de mot de passe, de suspension ou de droits révoque les sessions et les codes en attente.
+
+Origine : AGENTS.md de WarLike-Server (« les rôles se relisent en base à chaque requête »), étendu par CC.01 de WarLike Control Center.
+
+## WL-AUTH-002 — Aucun secret dans un navigateur ou dans Git (proposé)
+
+- Une application qui se connecte à Server le fait par **PKCE** : un code à usage unique de courte durée, échangé contre un jeton propre à l'application, gardé **en mémoire seulement** et envoyé sans cookie. Seuls le verifier et le state temporaires passent par `sessionStorage`.
+- Les clés des fournisseurs (GitHub, Linear, Slack, Cloudflare, OpenAI, Anthropic, Meshy) sont des secrets de déploiement de Server. Elles n'apparaissent ni dans une page, ni dans le stockage du navigateur, ni dans une réponse d'API, ni dans un journal.
+- Le CORS n'autorise que l'origine exacte de l'application, sans `Allow-Credentials` ; la politique `connect-src` d'une page ne liste que les origines dont elle a besoin.
+- Un jeton d'une application n'ouvre pas une autre application, ni le relais MCP.
+
+Origine : `docs/suite-app-api.md` de WarLike-Server (Academy, Business), CC.01 de WarLike Control Center.
+
+## WL-AUTH-003 — Une action sensible demande l'accord d'une autre personne (proposé)
+
+Fusionner, déployer, supprimer, dépenser ou configurer un connecteur demande une **approbation** :
+
+- **nominative** : l'auteur et l'approbateur sont enregistrés, et ce ne sont jamais la même personne ;
+- **limitée dans le temps** : la demande et l'approbation expirent ;
+- **à usage unique** : consommée de façon atomique, elle ne se rejoue pas ;
+- **liée à l'action exacte** : même action, même projet, même empreinte des paramètres ; l'approbateur doit avoir encore ses droits au moment de l'exécution.
+
+Le journal de ces décisions ne contient aucun secret.
+
+Origine : CC.01 de WarLike Control Center ; complète WL-PR-006, qui reste la règle pour les dépôts.
