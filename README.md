@@ -2,7 +2,7 @@
 
 Les règles communes aux dépôts de l'écosystème WarLike : ce qu'un dépôt doit contenir, comment on vérifie un changement, comment on protège une application web, comment on travaille à plusieurs (personnes et agents). Avec un relevé chiffré de l'état réel des dépôts.
 
-**Statut : proposition, version 0.1.0.** Ces règles sont tirées de deux sources : les règles déjà écrites par le propriétaire dans `AGENTS.md` de WarLike-Engine et de WarLike-Image-to-3D, et les pratiques relevées dans les dépôts les plus avancés. Elles ne s'imposent à un dépôt que lorsque son propriétaire les y adopte. Quand un dépôt a ses propres règles, ce sont elles qui priment.
+**Statut : proposition, version 0.2.0.** Ces règles sont tirées de deux sources : les règles déjà écrites par le propriétaire dans `AGENTS.md` de WarLike-Engine et de WarLike-Image-to-3D, et les pratiques relevées dans les dépôts les plus avancés. Elles ne s'imposent à un dépôt que lorsque son propriétaire les y adopte. Quand un dépôt a ses propres règles, ce sont elles qui priment.
 
 ## Les règles
 
@@ -10,12 +10,16 @@ Les règles communes aux dépôts de l'écosystème WarLike : ce qu'un dépôt d
 | --- | --- |
 | [1. Principes](docs/01-principes.md) | Ne rien inventer, ne rien détruire, la stabilité d'abord, local d'abord |
 | [2. Le dépôt](docs/02-depot.md) | README, version, organisation, propriété et licences |
-| [3. Qualité](docs/03-qualite.md) | Tests, essai dans un vrai navigateur, CI, ce que « vérifié » veut dire |
-| [4. Sécurité web](docs/04-securite-web.md) | Politique de sécurité, texte et HTML, données relues, liens, exports |
+| [3. Qualité](docs/03-qualite.md) | Tests, essai dans un vrai navigateur, CI, ce que « vérifié » veut dire, indicateurs et périmètres fiables |
+| [4. Sécurité web](docs/04-securite-web.md) | Politique de sécurité, texte et HTML, données relues, liens, exports, identités, secrets et approbations |
 | [5. Travail](docs/05-travail.md) | Branches, pull requests, autorisations, description d'une PR |
 | [6. État des dépôts](docs/06-etat-des-depots.md) | Relevé généré : où en est chaque dépôt face à ces règles |
 
 Les règles portent un identifiant (`WL-…`). Celles qui viennent de WarLike-Engine gardent le leur ; les nouvelles sont marquées « proposé ».
+
+## Changements
+
+- **0.2.0** — Règles proposées à la suite des lots CC.01 à CC.03 du Control Center : WL-AUTH-001 à 003 (identités, secrets, approbations) et WL-STATUS-001, WL-STATUS-002, WL-INV-001 (indicateurs et périmètres).
 
 ## Modèles à copier
 
